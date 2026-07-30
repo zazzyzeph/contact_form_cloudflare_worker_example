@@ -1,4 +1,4 @@
-# Cloudflare Pages Contact Form Example
+# Cloudflare Worker Contact Form Example
 
 A minimal [Cloudflare Worker](https://www.cloudflare.com/products/workers/) that receives a contact form POST, verifies it with
 [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/), and forwards it as an
