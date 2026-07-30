@@ -39,8 +39,7 @@ Then set the Turnstile secret (it's a secret, so it isn't stored in `wrangler.to
 npx wrangler secret put TURNSTILE_SECRET_KEY
 ```
 
-`wrangler.toml` is gitignored since it holds your real domain/addresses — keep
-`wrangler.toml.example` as the template for anyone else using this repo.
+`wrangler.toml` is gitignored since it holds your contact form email addresses destination.
 
 ## Development
 
