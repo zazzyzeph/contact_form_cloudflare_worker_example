@@ -71,12 +71,14 @@ Example minimal HTML form:
   <input type="text" name="name" required>
   <input type="email" name="email" required>
   <textarea name="message" required></textarea>
-  <input type="text" name="mood" style="display:none" tabindex="-1" autocomplete="off">
+  <input type="text" name="mood" tabindex="-1" autocomplete="off">
   <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY"></div>
   <button type="submit">Send</button>
 </form>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 ```
+
+note - set `input[name="mood"]` to `display:none` in a css file.
 
 ## Additional Suggestions
 
