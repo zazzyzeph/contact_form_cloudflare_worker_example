@@ -29,9 +29,9 @@ cp wrangler.toml.example wrangler.toml
 Edit `wrangler.toml`:
 
 - `ALLOWED_ORIGIN` — the site that's allowed to submit to this worker. Used for CORS - requests from any other `Origin` are rejected.
-- `origin_email_address` — the "from" address. Must be verified with Cloudflare Email Routing.
-- `destination_email_address` — where submissions get forwarded. Also needs to be a verified
-  Email Routing destination. Update it in both the `[vars]` and `[[send_email]]` sections.
+- `origin_email_address` — the "from" address. Must be a verified domain with [DNS managed by Cloudflare](https://developers.cloudflare.com/dns/manage-dns-records/).
+  - hot tip - your users won't see this from-address, so get the cheapest domain possible. You can currently get `<random_string_of_numbers>.xyz` domains for ~$0.85/yr! (thanks [gv14982](https://github.com/gv14982)!)
+- `destination_email_address` — where submissions get forwarded. Needs to be an email inbox, set up as an Email Routing destination. Update it in both the `[vars]` and `[[send_email]]` sections.
 
 Then set the Turnstile secret (it's a secret, so it isn't stored in `wrangler.toml`):
 
