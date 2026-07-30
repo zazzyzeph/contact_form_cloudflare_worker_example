@@ -39,7 +39,7 @@ Then set the Turnstile secret (it's a secret, so it isn't stored in `wrangler.to
 npx wrangler secret put TURNSTILE_SECRET_KEY
 ```
 
-`wrangler.toml` is gitignored since it holds your contact form email addresses destination.
+`wrangler.toml` is gitignored since it holds your contact form email address destination.
 
 ## Development
 
@@ -78,7 +78,7 @@ Example minimal HTML form:
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 ```
 
-note - set `input[name="mood"]` to `display:none` in a css file.
+Note - set `input[name="mood"]` to `display:none` in a css file.
 
 ## Additional Suggestions
 
