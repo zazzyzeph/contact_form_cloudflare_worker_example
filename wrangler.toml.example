@@ -1,0 +1,20 @@
+name = "contact-form-worker"
+main = "src/index.js"
+compatibility_flags = [ "nodejs_compat" ]
+compatibility_date = "2026-07-03"
+
+[vars]
+# The site that's allowed to POST to this worker (your CORS origin).
+ALLOWED_ORIGIN = "https://your-site.example"
+# Must be a mailbox on a domain you've verified with Cloudflare Email Routing.
+origin_email_address = "contact@your-routed-domain.example"
+# Where submissions get forwarded. Also needs to be a Cloudflare Email Routing destination.
+destination_email_address = "you@your-real-domain.example"
+
+[[send_email]]
+name = "SEND_EMAIL"
+destination_address = "you@your-real-domain.example"
+
+# TURNSTILE_SECRET_KEY is a secret, not a var, so it doesn't belong in this file.
+# Set it after copying this file to wrangler.toml:
+#   npx wrangler secret put TURNSTILE_SECRET_KEY

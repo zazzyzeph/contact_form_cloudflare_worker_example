@@ -1,0 +1,17 @@
+{
+  "name": "cloudflare-pages-contact-form-example",
+  "version": "1.0.0",
+  "description": "Boilerplate Cloudflare Worker for a contact form: Turnstile verification + email delivery via Cloudflare Email Routing.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "mimetext": "^3.0.28"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
