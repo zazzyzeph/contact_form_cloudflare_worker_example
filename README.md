@@ -82,5 +82,5 @@ Note - set `input[name="mood"]` to `display:none` in a css file.
 
 ## Additional Suggestions
 
-You may want to set up rate-limiting on your Worker via the [Cloudflare Dashboard](https://developers.cloudflare.com/waf/rate-limiting-rules/) or through the [Rate Limiting API](developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/) 
+You may want to set up rate-limiting on your Worker via the [Cloudflare Dashboard](https://developers.cloudflare.com/waf/rate-limiting-rules/) or through the [Rate Limiting API](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/) 
 
